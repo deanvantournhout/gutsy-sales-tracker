@@ -4,7 +4,7 @@ from datetime import date
 # --- PAGINA CONFIGURATIE ---
 st.set_page_config(
     page_title="Gutsy Live Sales Tracker",
-    page_icon="🐕",
+    page_icon="gutsy_logo.png",
     layout="centered",
     initial_sidebar_state="collapsed",
 )
